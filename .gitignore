@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Local env files (jangan di-commit karena berbeda di setiap komputer/deploy)
+.env.local
+*.local
+
+# Editor & OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json

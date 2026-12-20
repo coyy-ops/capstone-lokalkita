@@ -1,0 +1,123 @@
+{
+  "umkm": [
+    {
+      "id": 1,
+      "nama": "Dapur Uni Rani",
+      "inisial": "UR",
+      "kecamatan": "Pauh",
+      "alamat": "Jl. Dr. Moh. Hatta No. 14",
+      "whatsapp": "6281267001122",
+      "cerita": "Berawal dari dapur rumahan di sekitar kampus Pauh sejak 2021, Dapur Uni Rani menghadirkan brownies panggang cokelat dan bolu pisang segar tanpa pengawet untuk warga Kota Padang.",
+      "aktif": true,
+      "foto": ""
+    },
+    {
+      "id": 2,
+      "nama": "Kopi Ranah Minang",
+      "inisial": "KR",
+      "kecamatan": "Padang Barat",
+      "alamat": "Jl. Samudera No. 88",
+      "whatsapp": "6281374009988",
+      "cerita": "Menyajikan racikan kopi lokal Sumatera Barat dengan gula aren asli pilihan yang diseduh segar setiap hari.",
+      "aktif": true,
+      "foto": ""
+    },
+    {
+      "id": 3,
+      "nama": "Sanjai & Kriya Uni Eli",
+      "inisial": "SE",
+      "kecamatan": "Padang Utara",
+      "alamat": "Jl. Khatib Sulaiman No. 23",
+      "whatsapp": "6285263004455",
+      "cerita": "Menghadirkan keripik sanjai balado renyah dan kerajinan tenun songket buatan tangan pengrajin lokal Padang.",
+      "aktif": false,
+      "foto": ""
+    },
+    {
+      "id": 4,
+      "nama": "Rendang Mak Cik",
+      "inisial": "RM",
+      "kecamatan": "Kuranji",
+      "alamat": "Jl. By Pass Km. 8",
+      "whatsapp": "6281277003344",
+      "cerita": "Rendang daging sapi khas Minangkabau dimasak perlahan dengan santan segar dan rempah asli pilihan selama 8 jam.",
+      "aktif": true,
+      "foto": ""
+    }
+  ],
+  "produk": [
+    {
+      "id": 1,
+      "umkmId": 1,
+      "nama": "Brownies Cokelat Panggang",
+      "kategori": "Kue & Roti",
+      "harga": 45000,
+      "status": "Ready Stock",
+      "diperbarui": "7 Des 2026, 08:00 WIB",
+      "jamUpdate": "08:00",
+      "deskripsi": "Brownies panggang cokelat pekat ukuran 20x10 cm dengan taburan almond panggang dan choco chips. Dipanggang setiap pagi tanpa bahan pengawet.",
+      "foto": ""
+    },
+    {
+      "id": 2,
+      "umkmId": 1,
+      "nama": "Bolu Pisang Raja Lembut",
+      "kategori": "Kue & Roti",
+      "harga": 35000,
+      "status": "Limited Stock",
+      "diperbarui": "7 Des 2026, 09:15 WIB",
+      "jamUpdate": "09:15",
+      "deskripsi": "Bolu pisang raja matang pohon dengan tekstur super lembut dan aroma kayu manis tipis. Cocok untuk teman minum teh sore.",
+      "foto": ""
+    },
+    {
+      "id": 3,
+      "umkmId": 2,
+      "nama": "Kopi Susu Gula Aren Minang",
+      "kategori": "Minuman",
+      "harga": 22000,
+      "status": "Ready Stock",
+      "diperbarui": "7 Des 2026, 10:00 WIB",
+      "jamUpdate": "10:00",
+      "deskripsi": "Perpaduan espresso biji kopi pilihan Sumatera Barat, susu segar creamy, dan gula aren cair asli tanpa pemanis buatan.",
+      "foto": ""
+    },
+    {
+      "id": 4,
+      "umkmId": 4,
+      "nama": "Rendang Daging Sapi 250g",
+      "kategori": "Makanan",
+      "harga": 85000,
+      "status": "Ready Stock",
+      "diperbarui": "7 Des 2026, 06:45 WIB",
+      "jamUpdate": "06:45",
+      "deskripsi": "Rendang daging sapi khas Kuranji dengan bumbu meresap dan kemasan vakum higienis, tahan disimpan untuk stok lauk di rumah atau oleh-oleh.",
+      "foto": ""
+    },
+    {
+      "id": 5,
+      "umkmId": 3,
+      "nama": "Totebag Tenun Songket",
+      "kategori": "Kerajinan",
+      "harga": 65000,
+      "status": "Pre-order",
+      "diperbarui": "7 Des 2026, 07:30 WIB",
+      "jamUpdate": "07:30",
+      "deskripsi": "Totebag kanvas tebal dengan aksen tenun songket motif tradisional Minang. Dibuat sesuai pesanan dengan pengerjaan rapi 3-5 hari kerja.",
+      "foto": ""
+    },
+    {
+      "id": 6,
+      "umkmId": 3,
+      "nama": "Keripik Sanjai Balado Crisp",
+      "kategori": "Oleh-oleh",
+      "harga": 28000,
+      "status": "Out of Stock",
+      "diperbarui": "7 Des 2026, 11:00 WIB",
+      "jamUpdate": "11:00",
+      "deskripsi": "Keripik singkong iris tipis khas Minang berbalut bumbu balado merah pedas manis yang renyah dan tahan lama.",
+      "foto": ""
+    }
+  ],
+  "users": []
+}
